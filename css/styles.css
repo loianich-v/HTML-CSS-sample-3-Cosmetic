@@ -1,0 +1,144 @@
+/* css declaration */
+:root {
+  --color-primary-white: #ffffff;
+  --color-primary-blue: #2b7fff;
+  --color-primary-darkblue: #011c44;
+  --color-secondary-darkgrey: #4a4a4a;
+  --color-secondary-grey: #747272;
+  /* --color-secondary-darkblue: #011f4a; */
+  --color-secondary-yellow: #ffd02b;
+}
+
+/* fonts */
+/* roboto-regular - cyrillic_latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/roboto-v51-cyrillic_latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/roboto-v51-cyrillic_latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/roboto-v51-cyrillic_latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../fonts/roboto-v51-cyrillic_latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/roboto-v51-cyrillic_latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+body {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  /* font-size: 1.375rem; 22px */
+  font-size: 1.125rem; /* 18px */
+  line-height: 1.5;
+  color: var(--color-primary-darkblue);
+}
+
+ul {
+  list-style-type: none;
+}
+
+address {
+  font-style: normal;
+}
+
+a {
+  text-decoration: none;
+
+  font-size: 1.125rem; /* 18px */
+}
+
+/* link-decoration */
+.link-style {
+  color: var(--color-primary-darkblue);
+}
+
+.link-style:hover {
+  color: var(--color-primary-blue);
+}
+
+.accent-white {
+  /* color: var(--color-primary-white); */
+  color: #747272;
+}
+
+.accent-white:hover {
+  color: var(--color-primary-blue);
+}
+
+.button-call-order {
+  background: var(--color-primary-blue);
+  color: var(--color-primary-white);
+  border-radius: 32px;
+  font-weight: 600;
+}
+
+.button-call-order:hover {
+  background: var(--color-primary-white);
+  color: var(--color-primary-blue);
+  cursor: pointer;
+}
+
+/* hero-title */
+.hero-title {
+  font-size: 8.75rem; /* 140px */
+  font-weight: 700;
+  color: var(--color-primary-blue);
+}
+
+span.accent-blue {
+  color: var(--color-primary-blue);
+}
+
+span.bold-600 {
+  font-weight: 600;
+}
+
+/* section-title */
+.section-title {
+  font-size: 4rem; /* 64px */
+  font-weight: 700;
+}
+
+/* contacts-section */
+.contacts-items li {
+  color: var(--color-primary-white);
+  font-size: 1rem;
+}
+
+.address-style {
+  color: #747272;
+  font-size: 1rem;
+}
+
+.copytext {
+  color: var(--color-secondary-grey);
+  font-size: 0.875rem;
+}
